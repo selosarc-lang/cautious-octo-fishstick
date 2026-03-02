@@ -1,0 +1,6 @@
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  background: #d6c6b1;
+}

@@ -1,0 +1,13 @@
+.hero {
+  display: flex;
+  align-items: center;
+}
+
+.hero button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
